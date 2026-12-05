@@ -1,6 +1,6 @@
 # PI2-programacion-grupo-13
 
-github del proyecto:
+github del proyecto: https://github.com/marcosselas/PI2-programacion-grupo-13/tree/main
 
 Miembros: Marcos Selas Lérida, Xiao Zhang, Jun Wang, Hongsheng Zhu
 
