@@ -1,6 +1,9 @@
 # PI2-programacion-grupo-13
+
 github del proyecto:
+
 Miembros: Marcos Selas Lérida, Xiao Zhang, Jun Wang, Hongsheng Zhu
+
 proyecto nº3
 
 En este proyecto somos miembros del departamento de telemetría de una empresa donde se nos manda tratar una serie de datos en crudo para poder establecer los parámetros que harán volar al cohete AeroPY-1. 
