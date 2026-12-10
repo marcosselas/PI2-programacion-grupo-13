@@ -2,6 +2,8 @@
 
 ### GitHub del proyecto: https://github.com/marcosselas/PI2-programacion-grupo-13/tree/main
 
+### Presentación: https://docs.google.com/presentation/d/1SKGPLUrBNyMKHlxjCHg0qS9_QSrw_o1hRiqOIHzrau4/edit?usp=sharing
+
 ### Miembros: 
 * Marcos Selas Lérida
 * Xiao Zhang
